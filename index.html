@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>FinanceWeb</title>
+
+    <!-- Enlace a tu archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>💰 FinanceWeb</h1>
+
+    <div class="container">
+
+        <!-- Balance -->
+        <h2>Balance: $<span id="balance">0</span></h2>
+
+        <!-- Inputs -->
+        <input type="text" id="descripcion" placeholder="Descripción">
+        <input type="number" id="monto" placeholder="Monto">
+
+        <!-- Botones -->
+        <button onclick="agregarIngreso()">Agregar Ingreso</button>
+        <button onclick="agregarGasto()">Agregar Gasto</button>
+
+        <!-- Historial -->
+        <h3>Historial</h3>
+        <ul id="lista"></ul>
+
+        <!-- Botón reiniciar -->
+        <button onclick="reiniciarDatos()">Reiniciar datos</button>
+
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+
+</body>
+</html>

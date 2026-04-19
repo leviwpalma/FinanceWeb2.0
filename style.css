@@ -1,0 +1,23 @@
+/* Estilo general de la página */
+body {
+    font-family: Arial;
+    background: #1e1e2f;
+    color: white;
+    text-align: center;
+}
+
+/* Caja principal */
+.container {
+    background: #2c2c3e;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: auto;
+}
+
+/* Inputs y botones */
+input, button {
+    margin: 5px;
+    padding: 10px;
+    width: 90%;
+}
